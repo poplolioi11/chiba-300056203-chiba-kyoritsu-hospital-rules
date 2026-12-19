@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《共立病院規則》（千葉縣，1874，千葉大學附屬圖書館亥鼻分館，國書 300056203） / Kyōritsu byōin kisoku — Regulations of Kyōritsu Hospital, Chiba, Japan</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25418921</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「共立病院規則」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300056203">55730</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示未辨，〔 〕內為小字，｜隔開小字的右、左行。連讀版按段合欄，未增補現代句讀。 ab represents a physical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>共立病院規則</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300056203/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300056203/canvas/1"/>
+<ab xml:id="c002L01" type="column" n="L01">共立病院規則</ab>
+<ab xml:id="c002L02" type="column" n="L02">第一　醫局規則</ab>
+<ab xml:id="c002L03" type="column" n="L03">第一　當直醫師交代ハ午前八時ヲ以テ定期</ab>
+<ab xml:id="c002L04" type="column" n="L04">トス</ab>
+<ab xml:id="c002L05" type="column" n="L05">第二　入院患者ハ朝夕一囘ツヽ診察シ危險</ab>
+<ab xml:id="c002L06" type="column" n="L06">ノ者ハ數囘モ診察ス可シ</ab>
+<ab xml:id="c002L07" type="column" n="L07">但シ院外患者ハ重症ヲ除クノ外隔</ab>
+<ab xml:id="c002L08" type="column" n="L08">日一囘廻診スヘシ</ab>
+<ab xml:id="c002L09" type="column" n="L09">第三　患者入院ノ節ハ病症ト處方トヲ記シ</ab>
+<ab xml:id="c002L10" type="column" n="L10">之<unclear>ヲ</unclear>患者ニ渡シ置キ日々症候ノ變換</ab>
+<ab xml:id="c002L11" type="column" n="L11">藥劑ノ轉方等ヲ詳ニシ出院ノ節ハ醫</ab>
+<ab xml:id="c002L12" type="column" n="L12">局ニ收ムル者トス</ab>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300056203/canvas/2"/>
+<ab xml:id="c003R01" type="column" n="R01">第四　外來患者ハ診察ノ後チ處方書ヲ渡シ</ab>
+<ab xml:id="c003R02" type="column" n="R02">其用法ヲ懇切ニ說示ス可シ</ab>
+<ab xml:id="c003R03" type="column" n="R03">但シ入院患者ハ看護人ニ說示ス可</ab>
+<ab xml:id="c003R04" type="column" n="R04">シ</ab>
+<ab xml:id="c003R05" type="column" n="R05">第五　患者處方書ヲ藏置シ後照ニ供フヘシ</ab>
+<ab xml:id="c003R06" type="column" n="R06">第六　月末患者ノ數ヲ算シ病種ヲ分チ月表</ab>
+<ab xml:id="c003R07" type="column" n="R07">ヲ作ルヘシ</ab>
+<ab xml:id="c003R08" type="column" n="R08">第七　看病人取締向ニ注意シ勤惰ヲ視察每</ab>
+<ab xml:id="c003R09" type="column" n="R09">月院長ヘ申出ツヘシ</ab>
+<ab xml:id="c003R10" type="column" n="R10">第八　諸器械ハ丁寧ニ取扱フヘシ就中手術</ab>
+<ab xml:id="c003R11" type="column" n="R11">器械ハ時々掃除シ若シ<unclear>破</unclear>損鏽澁等有</ab>
+<ab xml:id="c003R12" type="column" n="R12">之ハ事務掛ヘ申出速カニ修理ヲ加ユ</ab>
+<ab xml:id="c003L01" type="column" n="L01">ヘシ</ab>
+<ab xml:id="c003L02" type="column" n="L02">第二　藥局規則</ab>
+<ab xml:id="c003L03" type="column" n="L03">第一　藥品配劑之儀ハ厘毛ノ差ニ因リ其効</ab>
+<ab xml:id="c003L04" type="column" n="L04">能ヲ謬ルノミナラス至重ノ人命ニモ</ab>
+<ab xml:id="c003L05" type="column" n="L05">相係ル儀ニ付精々秤量ニ注意配劑致</ab>
+<ab xml:id="c003L06" type="column" n="L06">スヘシ</ab>
+<ab xml:id="c003L07" type="column" n="L07">第二　外來患者ノ藥劑ハ醫局並ニ事務局ノ</ab>
+<ab xml:id="c003L08" type="column" n="L08">印書無之者ハ調劑致スヘカラス</ab>
+<ab xml:id="c003L09" type="column" n="L09">第三　藥品買入ノ節ハ院長ノ檢印ヲ受ケ事</ab>
+<ab xml:id="c003L10" type="column" n="L10">務局ニ差出ス可シ</ab>
+<ab xml:id="c003L11" type="column" n="L11">第四　高價ノ藥品ハ別ニ<unclear>篋</unclear>中ニ藏メ院長其</ab>
+<ab xml:id="c003L12" type="column" n="L12">開闔ヲ司ルヘシ</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300056203/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01">第三　入院規則</ab>
+<ab xml:id="c004R02" type="column" n="R02">第一　入院ヲ請フ者ハ屬族住所氏名職業年</ab>
+<ab xml:id="c004R03" type="column" n="R03">齡等ヲ詳記シ証人共々事務局ヘ申出</ab>
+<ab xml:id="c004R04" type="column" n="R04">ヘシ</ab>
+<ab xml:id="c004R05" type="column" n="R05">但シ証人ハ必ス印形ヲ持參ス可シ</ab>
+<ab xml:id="c004R06" type="column" n="R06">第二　証人ハ千葉縣下在籍ノ者タル可シ若</ab>
+<ab xml:id="c004R07" type="column" n="R07">シ其証人ナキ者ハ本人住所ノ戶長押</ab>
+<ab xml:id="c004R08" type="column" n="R08">印ノ引請書ヲ以テ申出ヘシ</ab>
+<ab xml:id="c004R09" type="column" n="R09">第三　入院料ハ一週間每ニ事務局ヘ納ムベ</ab>
+<ab xml:id="c004R10" type="column" n="R10">シ</ab>
+<ab xml:id="c004R11" type="column" n="R11">第四　寢具食器ハ院內ヘ准備有之候得共當</ab>
+<ab xml:id="c004R12" type="column" n="R12">人持參候儀ハ勝手タルヘシ</ab>
+<ab xml:id="c004L01" type="column" n="L01">第五　看病人附添候ハ當人ノ都合ニ因ルベ</ab>
+<ab xml:id="c004L02" type="column" n="L02">シ若シ附添人アル者ハ其賄料ヲ納メ</ab>
+<ab xml:id="c004L03" type="column" n="L03">シム院內ニ在テ別段看病人ヲ雇フ者</ab>
+<ab xml:id="c004L04" type="column" n="L04">ハ賄料ノ外ニ一ケ月金七十五錢ノ給</ab>
+<ab xml:id="c004L05" type="column" n="L05">料ヲ納メシム</ab>
+<ab xml:id="c004L06" type="column" n="L06">第六　入院料ヲ三等ニ分ツ左ノ如シ</ab>
+<ab xml:id="c004L07" type="column" n="L07">一等　一日金五十錢</ab>
+<ab xml:id="c004L08" type="column" n="L08">一室ニ一人ヲ置キ相當ノ賄ヲ供シ</ab>
+<ab xml:id="c004L09" type="column" n="L09">患者四人ニ付看病人一名ヲ附ス</ab>
+<ab xml:id="c004L10" type="column" n="L10">二等　一日金三拾壹錢貳厘五毛</ab>
+<ab xml:id="c004L11" type="column" n="L11">一室ニ三四人ヲ入レ二室每ニ看病</ab>
+<ab xml:id="c004L12" type="column" n="L12">人一人ヲ附ス</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300056203/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">三等　一日金拾八錢七厘五毛</ab>
+<ab xml:id="c005R02" type="column" n="R02">廣室ニ患者十餘人ヲ雜居セシメ一</ab>
+<ab xml:id="c005R03" type="column" n="R03">室ニ看病人一人ヲ附ス</ab>
+<ab xml:id="c005R04" type="column" n="R04">但男女室ヲ異ニスルハ勿論ナリ</ab>
+<ab xml:id="c005R05" type="column" n="R05">第四　病室規則</ab>
+<ab xml:id="c005R06" type="column" n="R06">第一　藥用攝生等ハ一切醫員ノ命ニ背ク可</ab>
+<ab xml:id="c005R07" type="column" n="R07">ラス</ab>
+<ab xml:id="c005R08" type="column" n="R08">第二　喫飯ハ定規ニ違フ可カラス</ab>
+<ab xml:id="c005R09" type="column" n="R09">但大患者ハ此限ニ非ス</ab>
+<ab xml:id="c005R10" type="column" n="R10">第三　廻診前ハ本席ヲ離ル可カラス</ab>
+<ab xml:id="c005R11" type="column" n="R11">第四　金銀其外大切ノ物品所持ス可ラス</ab>
+<ab xml:id="c005R12" type="column" n="R12">但無據物品ハ員數ヲ紙貳枚ニ記シ</ab>
+<ab xml:id="c005L01" type="column" n="L01">一枚ハ事務局ノ割印ヲ受ケ自分ニ</ab>
+<ab xml:id="c005L02" type="column" n="L02">之ヲ所持シ一枚ハ物品ト共ニ事務</ab>
+<ab xml:id="c005L03" type="column" n="L03">局ニ預ケ置キ受取候節所持ノ印紙</ab>
+<ab xml:id="c005L04" type="column" n="L04">ト引換ユヘシ</ab>
+<ab xml:id="c005L05" type="column" n="L05">第五　賄ノ外醫員ノ許可ヲ得スメ何物タリ</ab>
+<ab xml:id="c005L06" type="column" n="L06">𪜈食ス可ラス</ab>
+<ab xml:id="c005L07" type="column" n="L07">第六　外出スル<unclear>トキ</unclear>ハ必ス當直醫員ノ許可ヲ</ab>
+<ab xml:id="c005L08" type="column" n="L08">得テ其行先ハ事務局ニ届ケ置可シ</ab>
+<ab xml:id="c005L09" type="column" n="L09">但外泊ヲ禁スレ𪜈無據事故有之者</ab>
+<ab xml:id="c005L10" type="column" n="L10">ハ証人ノ證書ヲ以テ願出可シ</ab>
+<ab xml:id="c005L11" type="column" n="L11">第七　金銀貸借致スヘカラス</ab>
+<ab xml:id="c005L12" type="column" n="L12">第八　諸商人病室ニ入ルヲ禁ス</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300056203/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">第九　喧嘩口論及ヒ放聲謠吟ヲ禁ス</ab>
+<ab xml:id="c006R02" type="column" n="R02">第十　藥用ノ外飮酒ヲ禁ス</ab>
+<ab xml:id="c006R03" type="column" n="R03">第十一　午後十時ヨリ高聲ニ談話ス可カラス</ab>
+<ab xml:id="c006R04" type="column" n="R04">第五　外來患者診察規則</ab>
+<ab xml:id="c006R05" type="column" n="R05">第一　外來患者診察ハ一六休暇ヲ除クノ外</ab>
+<ab xml:id="c006R06" type="column" n="R06">每日午前八時ヨリ十一時迄ヲ定期ト</ab>
+<ab xml:id="c006R07" type="column" n="R07">ス</ab>
+<ab xml:id="c006R08" type="column" n="R08">但急病及ヒ遠方ノ者ハ此限ニ非ス</ab>
+<ab xml:id="c006R09" type="column" n="R09">第二　患者診察ヲ受クル後チ處方書ヲ受取</ab>
+<ab xml:id="c006R10" type="column" n="R10">リ之ヲ事務局ヘ持參シ藥價ヲ納メ其</ab>
+<ab xml:id="c006R11" type="column" n="R11">檢印ヲ受ケ更ニ藥局ヘ持參シ藥劑ト</ab>
+<ab xml:id="c006R12" type="column" n="R12">引換ユ可シ</ab>
+<ab xml:id="c006L01" type="column" n="L01">但藥價ハ左ノ割合ノ通相納ムヘシ</ab>
+<ab xml:id="c006L02" type="column" n="L02">水藥一日分</ab>
+<ab xml:id="c006L03" type="column" n="L03">金五錢</ab>
+<ab xml:id="c006L04" type="column" n="L04">丸藥散藥一日分</ab>
+<ab xml:id="c006L05" type="column" n="L05">金四錢</ab>
+<ab xml:id="c006L06" type="column" n="L06">頓服丸藥散藥一包</ab>
+<ab xml:id="c006L07" type="column" n="L07">金壹錢五厘</ab>
+<ab xml:id="c006L08" type="column" n="L08">外用藥一劑</ab>
+<ab xml:id="c006L09" type="column" n="L09">金四錢</ab>
+<ab xml:id="c006L10" type="column" n="L10">膏藥一貝</ab>
+<ab xml:id="c006L11" type="column" n="L11">金壹錢七厘</ab>
+<ab xml:id="c006L12" type="column" n="L12">點眼水一瓶</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300056203/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01">金貳錢五厘</ab>
+<ab xml:id="c007R02" type="column" n="R02">但シ藥瓶器類ハ藥價ノ外ナリ</ab>
+<ab xml:id="c007R03" type="column" n="R03">第三　貧困ニシテ醫藥ノ資ナキ者ハ戶長ノ</ab>
+<ab xml:id="c007R04" type="column" n="R04">證書ヲ以テ願出レハ藥價ヲ納ムルニ</ab>
+<ab xml:id="c007R05" type="column" n="R05">及ハサルヘシ</ab>
+<ab xml:id="c007R06" type="column" n="R06">第六　應招診察規則</ab>
+<ab xml:id="c007R07" type="column" n="R07">第一　外出診察ハ急病或ハ重病ニ限ル可シ</ab>
+<ab xml:id="c007R08" type="column" n="R08">第二　外出診察ヲ請フ者ハ大小區名町村名</ab>
+<ab xml:id="c007R09" type="column" n="R09">地所番號姓名ヲ詳記シ事務局ヘ申出</ab>
+<ab xml:id="c007R10" type="column" n="R10">ヘシ</ab>
+<ab xml:id="c007R11" type="column" n="R11">第三　車代馬代等ハ先方ニテ拂フベシ診察</ab>
+<ab xml:id="c007R12" type="column" n="R12">料ハ出スニ及ハス</ab>
+<ab xml:id="c007L01" type="column" n="L01">第四　喫飯時刻ナレハ有合品ヲ以テ飯ヲ出</ab>
+<ab xml:id="c007L02" type="column" n="L02">ス可シ決シテ酒ヲ出ス可ラス</ab>
+<ab xml:id="c007L03" type="column" n="L03">第五　千葉町ヨリ一里以外ハ招ニ應セサル</ab>
+<ab xml:id="c007L04" type="column" n="L04">ヘシ</ab>
+<ab xml:id="c007L05" type="column" n="L05">第七　事務局規則</ab>
+<ab xml:id="c007L06" type="column" n="L06">第一　日々藥劑ノ配出金錢ノ出納ヲ詳細簿</ab>
+<ab xml:id="c007L07" type="column" n="L07">記シ毫モ遺漏アルヘカラス</ab>
+<ab xml:id="c007L08" type="column" n="L08">第二　諸器械類新規買入修繕及ヒ藥品買入</ab>
+<ab xml:id="c007L09" type="column" n="L09">等醫局若シクハ藥局ヨリ申來ラハ速</ab>
+<ab xml:id="c007L10" type="column" n="L10">ニ調達淹滯ナカラシムヘシ</ab>
+<ab xml:id="c007L11" type="column" n="L11">但院長ノ檢印ナキ者ハ決テ取扱フ</ab>
+<ab xml:id="c007L12" type="column" n="L12">ヘカラス</ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300056203/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">第三　患者入院ノ節ハ當直醫員ヘ申報シ醫</ab>
+<ab xml:id="c008R02" type="column" n="R02">局ノ免狀有之上ニテ入院致タサセ出</ab>
+<ab xml:id="c008R03" type="column" n="R03">院ノ節モ醫局ノ證書有之上ニテ差許</ab>
+<ab xml:id="c008R04" type="column" n="R04">スヘシ</ab>
+<ab xml:id="c008R05" type="column" n="R05">第四　入院患者所持ノ金錢物品ヲ預ケ度旨</ab>
+<ab xml:id="c008R06" type="column" n="R06">申出ル時ハ員數品柄詳記シタル書面</ab>
+<ab xml:id="c008R07" type="column" n="R07">二通ヲ出サシメ之レニ割印シ一通ハ</ab>
+<ab xml:id="c008R08" type="column" n="R08">預ケ人ヘ渡シ置受取方申出候節印書</ab>
+<ab xml:id="c008R09" type="column" n="R09">ト引替下渡スヘシ</ab>
+<ab xml:id="c008R10" type="column" n="R10">第五　入院患者外出ノ儀ヲ届ケ來ラハ行先</ab>
+<ab xml:id="c008R11" type="column" n="R11">等詳細承リ置クヘシ</ab>
+<ab xml:id="c008R12" type="column" n="R12">第六　患者入院料並ニ附添看病人雇看病人</ab>
+<ab xml:id="c008L01" type="column" n="L01">ノ賄料給料一週間每ニ收領スヘシ</ab>
+<ab xml:id="c008L02" type="column" n="L02">第七　外來患者ヘハ診察所ノ手續ヲ示シ番</ab>
+<ab xml:id="c008L03" type="column" n="L03">號札ヲ渡スヘシ</ab>
+<ab xml:id="c008L04" type="column" n="L04">第八　外出診察ヲ請フ者アラハ大小區名村</ab>
+<ab xml:id="c008L05" type="column" n="L05">町名地所番號氏名ヲ聞糺シ當直醫員</ab>
+<ab xml:id="c008L06" type="column" n="L06">ヘ申報スヘシ</ab>
+<ab xml:id="c008L07" type="column" n="L07">第九　外來患者ノ藥劑ハ醫局ノ印書ヲ證シ</ab>
+<ab xml:id="c008L08" type="column" n="L08">藥劑藥瓶等ノ代價ヲ受取リ醫局ノ印</ab>
+<ab xml:id="c008L09" type="column" n="L09">書ヘ檢印シ藥局ヘ差廻スヘシ</ab>
+<ab xml:id="c008L10" type="column" n="L10">右之通假定候事</ab>
+<ab xml:id="c008L11" type="column" n="L11">明治七年八月</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300056203/canvas/8"/>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300056203/canvas/9"/></div></body></text></TEI>
