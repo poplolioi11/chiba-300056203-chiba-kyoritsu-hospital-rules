@@ -1,7 +1,8 @@
 {
   "frames": 10,
   "columns": 155,
-  "marked_groups": 4,
+  "marked_groups": 5,
   "gap_signs": 0,
-  "annotation_rows": 14
+  "annotation_rows": 5,
+  "decisions": 81
 }
